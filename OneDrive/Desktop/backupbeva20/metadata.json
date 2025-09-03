@@ -1,0 +1,7 @@
+{
+  "name": "BeVa-Nawd-Dee",
+  "description": "Conversational AI assistant for Wayne and Loren.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
